@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Submit Manuscript</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f7fb;
+}
+
+.container{
+max-width:900px;
+margin:30px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+}
+
+input,textarea,select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+}
+
+button{
+background:#0b4f8a;
+color:white;
+padding:12px 20px;
+border:none;
+cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Submit Manuscript</h1>
+
+<form>
+
+<input type="text" placeholder="Corresponding Author">
+
+<input type="email" placeholder="Email Address">
+
+<input type="text" placeholder="Article Title">
+
+<select>
+<option>Research Article</option>
+<option>Review Article</option>
+<option>Case Report</option>
+<option>Short Communication</option>
+</select>
+
+<textarea rows="6" placeholder="Abstract"></textarea>
+
+<label>Upload Manuscript</label>
+<input type="file">
+
+<button type="submit">
+Submit Manuscript
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
